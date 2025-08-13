@@ -25,8 +25,8 @@ BOT_TOKEN = "8345451402:AAG_GtM_8wsdXA3_AS0TknCYa_0IGarH_Jk"
 MAIN_CHANNEL_USERNAME = "Unix_Bots"  # The @username of your mandatory channel.
 
 # --- Reaction Emoji Lists ---
-POSITIVE_REACTIONS = ["👍", "❤️", "🔥", "🎉", "👏", "🤩", "💯"]
-FALLBACK_REACTIONS = ["👌", "😁", "🤔", "👀", "🤔"]
+POSITIVE_REACTIONS = ["👍", "❤️", "🔥", "🎉", "👏", "🤩", "💯", "🙏", "💘", "😘", "🤗", "🆒", "😇", "⚡", "🫡"]
+FALLBACK_REACTIONS = ["👌", "😁", "❤️‍🔥", "🥰", "💋"]
 
 # --- Logging Setup ---
 # Configure logging to provide detailed output for easier debugging.
@@ -284,3 +284,4 @@ def main() -> None:
 if __name__ == "__main__":
     keep_alive()
     main()
+
